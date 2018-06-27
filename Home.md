@@ -1,10 +1,12 @@
 # Welcome to the food-delivery-api-rest-spark wiki!
 
-This is a project to understend how an API implemented in spark works.
+It is a CRUD of a food delivery, manage Order, products and restaurants.
 
-Spark Java is a freamwork ease and fast for web application.
+This is a project to understand how an API implemented in spark works.
 
-With spark you will have a clean code.
+Spark Java is a framework ease and fast for web application.
+
+With spark, you will have a clean code.
 
 The main reference about this framework you can find in:
 * [SparkJava](http://sparkjava.com/)
